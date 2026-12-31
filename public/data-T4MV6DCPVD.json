@@ -1707,7 +1707,7 @@
   {
     "date": "2026-02-02",
     "count": 136.12,
-    "level": 3,
+    "level": 1,
     "inputTokens": 16907,
     "outputTokens": 6208,
     "totalTokens": 153981637,
@@ -1737,7 +1737,7 @@
   {
     "date": "2026-02-03",
     "count": 59.67,
-    "level": 2,
+    "level": 1,
     "inputTokens": 8196,
     "outputTokens": 3859,
     "totalTokens": 67570780,
@@ -1767,7 +1767,7 @@
   {
     "date": "2026-02-04",
     "count": 123.34,
-    "level": 3,
+    "level": 1,
     "inputTokens": 31675,
     "outputTokens": 8687,
     "totalTokens": 168834147,
@@ -1797,7 +1797,7 @@
   {
     "date": "2026-02-05",
     "count": 120.81,
-    "level": 3,
+    "level": 1,
     "inputTokens": 13181,
     "outputTokens": 17691,
     "totalTokens": 127651583,
@@ -1827,7 +1827,7 @@
   {
     "date": "2026-02-06",
     "count": 134.48,
-    "level": 3,
+    "level": 1,
     "inputTokens": 10421,
     "outputTokens": 41354,
     "totalTokens": 187092162,
@@ -1862,7 +1862,7 @@
   {
     "date": "2026-02-07",
     "count": 101.17,
-    "level": 3,
+    "level": 1,
     "inputTokens": 10331,
     "outputTokens": 19797,
     "totalTokens": 114348109,
@@ -1892,7 +1892,7 @@
   {
     "date": "2026-02-08",
     "count": 126.57,
-    "level": 3,
+    "level": 1,
     "inputTokens": 9773,
     "outputTokens": 28122,
     "totalTokens": 131570471,
@@ -1922,7 +1922,7 @@
   {
     "date": "2026-02-09",
     "count": 96.71,
-    "level": 3,
+    "level": 1,
     "inputTokens": 7851,
     "outputTokens": 48808,
     "totalTokens": 126643382,
@@ -1952,7 +1952,7 @@
   {
     "date": "2026-02-10",
     "count": 108.43,
-    "level": 3,
+    "level": 1,
     "inputTokens": 6438,
     "outputTokens": 26366,
     "totalTokens": 150681738,
@@ -1982,7 +1982,7 @@
   {
     "date": "2026-02-11",
     "count": 74.32,
-    "level": 2,
+    "level": 1,
     "inputTokens": 10895,
     "outputTokens": 12358,
     "totalTokens": 93013129,
@@ -2012,7 +2012,7 @@
   {
     "date": "2026-02-12",
     "count": 141.43,
-    "level": 4,
+    "level": 1,
     "inputTokens": 32806,
     "outputTokens": 15244,
     "totalTokens": 258726747,
@@ -2042,7 +2042,7 @@
   {
     "date": "2026-02-13",
     "count": 99.42,
-    "level": 3,
+    "level": 1,
     "inputTokens": 19685,
     "outputTokens": 10882,
     "totalTokens": 186473069,
@@ -2072,7 +2072,7 @@
   {
     "date": "2026-02-14",
     "count": 101.46,
-    "level": 3,
+    "level": 1,
     "inputTokens": 18373,
     "outputTokens": 5401,
     "totalTokens": 188184796,
@@ -2097,7 +2097,7 @@
   {
     "date": "2026-02-15",
     "count": 94.65,
-    "level": 3,
+    "level": 1,
     "inputTokens": 21968,
     "outputTokens": 5227,
     "totalTokens": 176449521,
@@ -2127,7 +2127,7 @@
   {
     "date": "2026-02-16",
     "count": 69.87,
-    "level": 2,
+    "level": 1,
     "inputTokens": 13911,
     "outputTokens": 3745,
     "totalTokens": 131466709,
@@ -2152,7 +2152,7 @@
   {
     "date": "2026-02-17",
     "count": 77.63,
-    "level": 2,
+    "level": 1,
     "inputTokens": 13509,
     "outputTokens": 6714,
     "totalTokens": 113500001,
@@ -2182,7 +2182,7 @@
   {
     "date": "2026-02-18",
     "count": 187.12,
-    "level": 4,
+    "level": 1,
     "inputTokens": 8668,
     "outputTokens": 51501,
     "totalTokens": 229662829,
@@ -2217,7 +2217,7 @@
   {
     "date": "2026-02-19",
     "count": 108.84,
-    "level": 3,
+    "level": 1,
     "inputTokens": 6684,
     "outputTokens": 36109,
     "totalTokens": 123050581,
@@ -2247,7 +2247,7 @@
   {
     "date": "2026-02-20",
     "count": 47.14,
-    "level": 2,
+    "level": 1,
     "inputTokens": 21420,
     "outputTokens": 7596,
     "totalTokens": 71487235,
@@ -2272,7 +2272,7 @@
   {
     "date": "2026-02-21",
     "count": 133.12,
-    "level": 3,
+    "level": 1,
     "inputTokens": 21756,
     "outputTokens": 12452,
     "totalTokens": 237199703,
@@ -2307,7 +2307,7 @@
   {
     "date": "2026-02-22",
     "count": 69.19,
-    "level": 2,
+    "level": 1,
     "inputTokens": 6864,
     "outputTokens": 18349,
     "totalTokens": 133260020,
@@ -2496,6 +2496,2166 @@
       {
         "model": "claude-sonnet-4-6",
         "cost": 15.97
+      }
+    ]
+  },
+  {
+    "date": "2026-03-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-03-31",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-04-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-05-31",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-06-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-07-31",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-31",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-31",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-22",
+    "count": 2.9,
+    "level": 1,
+    "inputTokens": 134,
+    "outputTokens": 20225,
+    "totalTokens": 6678126,
+    "cacheReadTokens": 6508344,
+    "cacheCreationTokens": 149423,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 2.9
+      }
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "count": 35.08,
+    "level": 1,
+    "inputTokens": 226401,
+    "outputTokens": 253408,
+    "totalTokens": 43575459,
+    "cacheReadTokens": 40301360,
+    "cacheCreationTokens": 2794290,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 32.99
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 2.04
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.06
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-27",
+    "count": 0.02,
+    "level": 1,
+    "inputTokens": 2,
+    "outputTokens": 3895,
+    "totalTokens": 81744,
+    "cacheReadTokens": 0,
+    "cacheCreationTokens": 77847,
+    "cacheHitRate": 0,
+    "modelsUsed": [
+      "claude-haiku-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.02
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-29",
+    "count": 19.27,
+    "level": 1,
+    "inputTokens": 491,
+    "outputTokens": 211918,
+    "totalTokens": 47760146,
+    "cacheReadTokens": 46476282,
+    "cacheCreationTokens": 1071455,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 19.15
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.12
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "count": 136.72,
+    "level": 1,
+    "inputTokens": 2046724,
+    "outputTokens": 1175297,
+    "totalTokens": 299241512,
+    "cacheReadTokens": 289071209,
+    "cacheCreationTokens": 6948282,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 114.53
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 22.18
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "count": 290.99,
+    "level": 1,
+    "inputTokens": 3500640,
+    "outputTokens": 2300318,
+    "totalTokens": 645578492,
+    "cacheReadTokens": 624006443,
+    "cacheCreationTokens": 15771091,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 249
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 41.99
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "count": 3.79,
+    "level": 1,
+    "inputTokens": 78312,
+    "outputTokens": 12553,
+    "totalTokens": 1890354,
+    "cacheReadTokens": 1580874,
+    "cacheCreationTokens": 218615,
+    "cacheHitRate": 88,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 2.44
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 1.35
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-05",
+    "count": 40.56,
+    "level": 1,
+    "inputTokens": 348346,
+    "outputTokens": 332466,
+    "totalTokens": 71628432,
+    "cacheReadTokens": 69180039,
+    "cacheCreationTokens": 1767581,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 23.75
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 16.79
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.02
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "count": 116.14,
+    "level": 1,
+    "inputTokens": 1852277,
+    "outputTokens": 1168372,
+    "totalTokens": 268790904,
+    "cacheReadTokens": 261239653,
+    "cacheCreationTokens": 4530602,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 96.32
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 19.72
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.1
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "count": 5.54,
+    "level": 1,
+    "inputTokens": 78,
+    "outputTokens": 20738,
+    "totalTokens": 3744580,
+    "cacheReadTokens": 3472967,
+    "cacheCreationTokens": 250797,
+    "cacheHitRate": 93,
+    "modelsUsed": [
+      "claude-fable-5-2"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 5.54
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-09",
+    "count": 157.77,
+    "level": 1,
+    "inputTokens": 2087411,
+    "outputTokens": 1319331,
+    "totalTokens": 240658746,
+    "cacheReadTokens": 231070532,
+    "cacheCreationTokens": 6181472,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-4-8",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 109.34
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 48.07
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 0.27
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.1
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "count": 81.05,
+    "level": 1,
+    "inputTokens": 482494,
+    "outputTokens": 368982,
+    "totalTokens": 113129136,
+    "cacheReadTokens": 107775828,
+    "cacheCreationTokens": 4501832,
+    "cacheHitRate": 96,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 40.61
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 39.9
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.49
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.05
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "count": 81.66,
+    "level": 1,
+    "inputTokens": 310655,
+    "outputTokens": 139766,
+    "totalTokens": 33248171,
+    "cacheReadTokens": 27258400,
+    "cacheCreationTokens": 5539350,
+    "cacheHitRate": 83,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 62.53
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 19.11
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.02
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "count": 19.66,
+    "level": 1,
+    "inputTokens": 154718,
+    "outputTokens": 64171,
+    "totalTokens": 16044474,
+    "cacheReadTokens": 14142615,
+    "cacheCreationTokens": 1682970,
+    "cacheHitRate": 89,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 14.53
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 5.12
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.02
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "count": 103.38,
+    "level": 1,
+    "inputTokens": 851399,
+    "outputTokens": 981234,
+    "totalTokens": 178520466,
+    "cacheReadTokens": 170775160,
+    "cacheCreationTokens": 5912673,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 55.94
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 37.63
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 9.76
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.06
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "count": 21.1,
+    "level": 1,
+    "inputTokens": 323,
+    "outputTokens": 62613,
+    "totalTokens": 27179288,
+    "cacheReadTokens": 25639025,
+    "cacheCreationTokens": 1477327,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 10.77
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 9.88
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.4
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.04
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "count": 31.33,
+    "level": 1,
+    "inputTokens": 264899,
+    "outputTokens": 155862,
+    "totalTokens": 57370300,
+    "cacheReadTokens": 55264622,
+    "cacheCreationTokens": 1684917,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 25.27
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 4.42
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 1.61
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-23",
+    "count": 415.87,
+    "level": 1,
+    "inputTokens": 11543911,
+    "outputTokens": 5034174,
+    "totalTokens": 411759554,
+    "cacheReadTokens": 373285885,
+    "cacheCreationTokens": 21895584,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-4-8",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 244.92
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 165.14
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 5.42
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 0.22
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.16
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "count": 1027.26,
+    "level": 3,
+    "inputTokens": 16172681,
+    "outputTokens": 8817693,
+    "totalTokens": 1150408244,
+    "cacheReadTokens": 1064604426,
+    "cacheCreationTokens": 60813444,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 640.22
+      },
+      {
+        "model": "claude-opus-5-6",
+        "cost": 385.59
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.81
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 0.65
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "count": 2053.28,
+    "level": 4,
+    "inputTokens": 33802642,
+    "outputTokens": 17229289,
+    "totalTokens": 2430346391,
+    "cacheReadTokens": 2261972556,
+    "cacheCreationTokens": 117341904,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-4-8",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 1355.22
+      },
+      {
+        "model": "claude-opus-5-6",
+        "cost": 668.9
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 15.9
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 11.61
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 1.65
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "count": 54.61,
+    "level": 1,
+    "inputTokens": 860,
+    "outputTokens": 350543,
+    "totalTokens": 79718777,
+    "cacheReadTokens": 72609048,
+    "cacheCreationTokens": 6758326,
+    "cacheHitRate": 91,
+    "modelsUsed": [
+      "claude-haiku-5-5",
+      "claude-opus-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 54.51
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.09
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-28",
+    "count": 151.71,
+    "level": 1,
+    "inputTokens": 936229,
+    "outputTokens": 1345831,
+    "totalTokens": 224478466,
+    "cacheReadTokens": 206582345,
+    "cacheCreationTokens": 15614061,
+    "cacheHitRate": 93,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 140.68
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 10.69
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.34
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "count": 315.36,
+    "level": 1,
+    "inputTokens": 6039671,
+    "outputTokens": 3011139,
+    "totalTokens": 355918381,
+    "cacheReadTokens": 320341627,
+    "cacheCreationTokens": 26525944,
+    "cacheHitRate": 92,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 241.15
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 71.97
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 1.96
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.27
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "count": 264.89,
+    "level": 1,
+    "inputTokens": 5670876,
+    "outputTokens": 3030402,
+    "totalTokens": 305003151,
+    "cacheReadTokens": 277261201,
+    "cacheCreationTokens": 19040672,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 185.41
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 73.28
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 5.96
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.24
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "count": 797.19,
+    "level": 2,
+    "inputTokens": 14997784,
+    "outputTokens": 8584890,
+    "totalTokens": 993967628,
+    "cacheReadTokens": 909900719,
+    "cacheCreationTokens": 60484235,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 591.88
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 193.43
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 10.95
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.94
       }
     ]
   }
