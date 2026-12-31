@@ -6260,11 +6260,11 @@
   },
   {
     "date": "2026-12-31",
-    "count": 1908.81,
+    "count": 1912.98,
     "level": 2,
-    "inputTokens": 35997809,
-    "outputTokens": 19936072,
-    "totalTokens": 2851220940,
+    "inputTokens": 35997899,
+    "outputTokens": 19952199,
+    "totalTokens": 2861779274,
     "cacheHitRate": 95,
     "modelsUsed": [
       "claude-fable-5-2",
@@ -6278,7 +6278,7 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 1332.05
+        "cost": 1336.22
       },
       {
         "model": "claude-fable-5-2",
