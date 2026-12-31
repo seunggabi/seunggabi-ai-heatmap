@@ -6308,12 +6308,12 @@
   },
   {
     "date": "2027-01-01",
-    "count": 19.03,
+    "count": 23.79,
     "level": 1,
-    "inputTokens": 51742,
-    "outputTokens": 95042,
-    "totalTokens": 29730460,
-    "cacheHitRate": 95,
+    "inputTokens": 51832,
+    "outputTokens": 113219,
+    "totalTokens": 42730180,
+    "cacheHitRate": 96,
     "modelsUsed": [
       "claude-opus-5-6",
       "claude-fable-5-2",
@@ -6323,7 +6323,7 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 18.16
+        "cost": 22.92
       },
       {
         "model": "claude-fable-5-2",
