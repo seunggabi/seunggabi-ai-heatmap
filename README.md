@@ -2,7 +2,7 @@
 
 AI usage cost heatmap powered by [ai-heatmap](https://github.com/seunggabi/ai-heatmap).
 
-![AI Heatmap](https://seunggabi.github.io/seunggabi-ai-heatmap/heatmap.svg)
+![AI Heatmap](https://seunggabi.com/seunggabi-ai-heatmap/heatmap.svg)
 
 ## Usage
 
