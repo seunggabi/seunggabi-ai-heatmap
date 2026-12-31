@@ -2786,14 +2786,14 @@
   },
   {
     "date": "2026-12-31",
-    "count": 539.55,
+    "count": 579.42,
     "level": 4,
-    "inputTokens": 12015525,
-    "outputTokens": 6055745,
-    "totalTokens": 889051715,
-    "cacheReadTokens": 831393216,
-    "cacheCreationTokens": 39587229,
-    "cacheHitRate": 95,
+    "inputTokens": 12584973,
+    "outputTokens": 6486408,
+    "totalTokens": 964892828,
+    "cacheReadTokens": 903678853,
+    "cacheCreationTokens": 42142594,
+    "cacheHitRate": 96,
     "modelsUsed": [
       "claude-fable-5-2",
       "claude-haiku-5-5",
@@ -2806,15 +2806,15 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 297.57
+        "cost": 319.97
       },
       {
         "model": "claude-fable-5-2",
-        "cost": 150.9
+        "cost": 162.13
       },
       {
         "model": "claude-sonnet-5-6",
-        "cost": 89.31
+        "cost": 95.56
       },
       {
         "model": "claude-opus-5-5",
