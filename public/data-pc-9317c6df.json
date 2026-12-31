@@ -4161,21 +4161,21 @@
   },
   {
     "date": "2027-01-01",
-    "count": 2.36,
+    "count": 2.99,
     "level": 1,
-    "inputTokens": 54,
-    "outputTokens": 11522,
-    "totalTokens": 4943516,
-    "cacheReadTokens": 4785855,
-    "cacheCreationTokens": 146085,
-    "cacheHitRate": 97,
+    "inputTokens": 64,
+    "outputTokens": 12408,
+    "totalTokens": 5493238,
+    "cacheReadTokens": 5270341,
+    "cacheCreationTokens": 210425,
+    "cacheHitRate": 96,
     "modelsUsed": [
       "claude-opus-5-6"
     ],
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 2.36
+        "cost": 2.99
       }
     ]
   }
