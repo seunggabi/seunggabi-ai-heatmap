@@ -4121,13 +4121,13 @@
   },
   {
     "date": "2026-12-31",
-    "count": 191.79,
+    "count": 195.78,
     "level": 1,
-    "inputTokens": 1848121,
-    "outputTokens": 1326408,
-    "totalTokens": 410730144,
-    "cacheReadTokens": 398161043,
-    "cacheCreationTokens": 9394572,
+    "inputTokens": 1848219,
+    "outputTokens": 1346341,
+    "totalTokens": 424265166,
+    "cacheReadTokens": 411562145,
+    "cacheCreationTokens": 9508461,
     "cacheHitRate": 98,
     "modelsUsed": [
       "claude-fable-5-2",
@@ -4139,7 +4139,7 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 170.92
+        "cost": 174.91
       },
       {
         "model": "claude-fable-5-2",
