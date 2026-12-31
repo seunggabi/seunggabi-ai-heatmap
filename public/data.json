@@ -6308,11 +6308,11 @@
   },
   {
     "date": "2027-01-01",
-    "count": 101.2,
+    "count": 110.18,
     "level": 1,
-    "inputTokens": 2123962,
-    "outputTokens": 1082060,
-    "totalTokens": 167243289,
+    "inputTokens": 2350420,
+    "outputTokens": 1177075,
+    "totalTokens": 174400459,
     "cacheHitRate": 96,
     "modelsUsed": [
       "claude-fable-5-2",
@@ -6323,15 +6323,15 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 62.97
+        "cost": 68.38
       },
       {
         "model": "claude-fable-5-2",
-        "cost": 27.82
+        "cost": 30.85
       },
       {
         "model": "claude-sonnet-5-6",
-        "cost": 10.11
+        "cost": 10.64
       },
       {
         "model": "claude-haiku-5-5",
