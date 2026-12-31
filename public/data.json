@@ -1705,7 +1705,7 @@
   {
     "date": "2026-02-02",
     "count": 136.12,
-    "level": 3,
+    "level": 1,
     "inputTokens": 16907,
     "outputTokens": 6208,
     "totalTokens": 153981637,
@@ -1733,7 +1733,7 @@
   {
     "date": "2026-02-03",
     "count": 59.67,
-    "level": 2,
+    "level": 1,
     "inputTokens": 8196,
     "outputTokens": 3859,
     "totalTokens": 67570780,
@@ -1761,7 +1761,7 @@
   {
     "date": "2026-02-04",
     "count": 123.34,
-    "level": 3,
+    "level": 1,
     "inputTokens": 31675,
     "outputTokens": 8687,
     "totalTokens": 168834147,
@@ -1789,7 +1789,7 @@
   {
     "date": "2026-02-05",
     "count": 120.81,
-    "level": 3,
+    "level": 1,
     "inputTokens": 13181,
     "outputTokens": 17691,
     "totalTokens": 127651583,
@@ -1817,7 +1817,7 @@
   {
     "date": "2026-02-06",
     "count": 134.48,
-    "level": 3,
+    "level": 1,
     "inputTokens": 10421,
     "outputTokens": 41354,
     "totalTokens": 187092162,
@@ -1850,7 +1850,7 @@
   {
     "date": "2026-02-07",
     "count": 101.17,
-    "level": 3,
+    "level": 1,
     "inputTokens": 10331,
     "outputTokens": 19797,
     "totalTokens": 114348109,
@@ -1878,7 +1878,7 @@
   {
     "date": "2026-02-08",
     "count": 126.57,
-    "level": 3,
+    "level": 1,
     "inputTokens": 9773,
     "outputTokens": 28122,
     "totalTokens": 131570471,
@@ -1906,7 +1906,7 @@
   {
     "date": "2026-02-09",
     "count": 96.71,
-    "level": 3,
+    "level": 1,
     "inputTokens": 7851,
     "outputTokens": 48808,
     "totalTokens": 126643382,
@@ -1934,7 +1934,7 @@
   {
     "date": "2026-02-10",
     "count": 108.43,
-    "level": 3,
+    "level": 1,
     "inputTokens": 6438,
     "outputTokens": 26366,
     "totalTokens": 150681738,
@@ -1962,7 +1962,7 @@
   {
     "date": "2026-02-11",
     "count": 74.32,
-    "level": 2,
+    "level": 1,
     "inputTokens": 10895,
     "outputTokens": 12358,
     "totalTokens": 93013129,
@@ -1990,7 +1990,7 @@
   {
     "date": "2026-02-12",
     "count": 141.43,
-    "level": 4,
+    "level": 1,
     "inputTokens": 32806,
     "outputTokens": 15244,
     "totalTokens": 258726747,
@@ -2018,7 +2018,7 @@
   {
     "date": "2026-02-13",
     "count": 99.42,
-    "level": 3,
+    "level": 1,
     "inputTokens": 19685,
     "outputTokens": 10882,
     "totalTokens": 186473069,
@@ -2046,7 +2046,7 @@
   {
     "date": "2026-02-14",
     "count": 101.46,
-    "level": 3,
+    "level": 1,
     "inputTokens": 18373,
     "outputTokens": 5401,
     "totalTokens": 188184796,
@@ -2069,7 +2069,7 @@
   {
     "date": "2026-02-15",
     "count": 94.65,
-    "level": 3,
+    "level": 1,
     "inputTokens": 21968,
     "outputTokens": 5227,
     "totalTokens": 176449521,
@@ -2097,7 +2097,7 @@
   {
     "date": "2026-02-16",
     "count": 69.87,
-    "level": 2,
+    "level": 1,
     "inputTokens": 13911,
     "outputTokens": 3745,
     "totalTokens": 131466709,
@@ -2120,7 +2120,7 @@
   {
     "date": "2026-02-17",
     "count": 77.63,
-    "level": 2,
+    "level": 1,
     "inputTokens": 13509,
     "outputTokens": 6714,
     "totalTokens": 113500001,
@@ -2148,7 +2148,7 @@
   {
     "date": "2026-02-18",
     "count": 187.12,
-    "level": 4,
+    "level": 1,
     "inputTokens": 8668,
     "outputTokens": 51501,
     "totalTokens": 229662829,
@@ -2181,7 +2181,7 @@
   {
     "date": "2026-02-19",
     "count": 108.84,
-    "level": 3,
+    "level": 1,
     "inputTokens": 6684,
     "outputTokens": 36109,
     "totalTokens": 123050581,
@@ -2209,7 +2209,7 @@
   {
     "date": "2026-02-20",
     "count": 47.14,
-    "level": 2,
+    "level": 1,
     "inputTokens": 21420,
     "outputTokens": 7596,
     "totalTokens": 71487235,
@@ -2232,7 +2232,7 @@
   {
     "date": "2026-02-21",
     "count": 133.12,
-    "level": 3,
+    "level": 1,
     "inputTokens": 21756,
     "outputTokens": 12452,
     "totalTokens": 237199703,
@@ -2265,7 +2265,7 @@
   {
     "date": "2026-02-22",
     "count": 69.19,
-    "level": 2,
+    "level": 1,
     "inputTokens": 6864,
     "outputTokens": 18349,
     "totalTokens": 133260020,
@@ -2833,13 +2833,39 @@
   },
   {
     "date": "2026-05-19",
-    "count": 0,
-    "level": 0
+    "count": 5.23,
+    "level": 1,
+    "inputTokens": 1197,
+    "outputTokens": 31616,
+    "totalTokens": 3047144,
+    "cacheHitRate": 90,
+    "modelsUsed": [
+      "claude-opus-4-7"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-7",
+        "cost": 5.23
+      }
+    ]
   },
   {
     "date": "2026-05-20",
-    "count": 0,
-    "level": 0
+    "count": 10.06,
+    "level": 1,
+    "inputTokens": 6731,
+    "outputTokens": 93998,
+    "totalTokens": 7018712,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-4-7"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-7",
+        "cost": 10.06
+      }
+    ]
   },
   {
     "date": "2026-05-21",
@@ -3038,28 +3064,93 @@
   },
   {
     "date": "2026-06-29",
-    "count": 0,
-    "level": 0
+    "count": 3.5,
+    "level": 1,
+    "inputTokens": 12150,
+    "outputTokens": 27726,
+    "totalTokens": 2420302,
+    "cacheHitRate": 93,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 3.5
+      }
+    ]
   },
   {
     "date": "2026-06-30",
-    "count": 0,
-    "level": 0
+    "count": 58.68,
+    "level": 1,
+    "inputTokens": 10932,
+    "outputTokens": 344242,
+    "totalTokens": 79471906,
+    "cacheHitRate": 99,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 58.68
+      }
+    ]
   },
   {
     "date": "2026-07-01",
-    "count": 0,
-    "level": 0
+    "count": 41.93,
+    "level": 1,
+    "inputTokens": 3012,
+    "outputTokens": 117634,
+    "totalTokens": 52688609,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 41.93
+      }
+    ]
   },
   {
     "date": "2026-07-02",
-    "count": 0,
-    "level": 0
+    "count": 54.03,
+    "level": 1,
+    "inputTokens": 17295,
+    "outputTokens": 268468,
+    "totalTokens": 48923846,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 54.03
+      }
+    ]
   },
   {
     "date": "2026-07-03",
-    "count": 0,
-    "level": 0
+    "count": 3.96,
+    "level": 1,
+    "inputTokens": 15159,
+    "outputTokens": 43074,
+    "totalTokens": 2932903,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 3.96
+      }
+    ]
   },
   {
     "date": "2026-07-04",
@@ -3078,23 +3169,90 @@
   },
   {
     "date": "2026-07-07",
-    "count": 0,
-    "level": 0
+    "count": 68.29,
+    "level": 1,
+    "inputTokens": 243037,
+    "outputTokens": 409443,
+    "totalTokens": 86308045,
+    "cacheHitRate": 96,
+    "modelsUsed": [
+      "claude-fable-5",
+      "claude-opus-4-8",
+      "claude-sonnet-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 52.37
+      },
+      {
+        "model": "claude-sonnet-5",
+        "cost": 10.15
+      },
+      {
+        "model": "claude-fable-5",
+        "cost": 5.76
+      }
+    ]
   },
   {
     "date": "2026-07-08",
-    "count": 0,
-    "level": 0
+    "count": 5.14,
+    "level": 1,
+    "inputTokens": 1618,
+    "outputTokens": 6593,
+    "totalTokens": 680079,
+    "cacheHitRate": 27,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 5.14
+      }
+    ]
   },
   {
     "date": "2026-07-09",
-    "count": 0,
-    "level": 0
+    "count": 64.74,
+    "level": 1,
+    "inputTokens": 16855,
+    "outputTokens": 189474,
+    "totalTokens": 68708049,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5",
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 47.96
+      },
+      {
+        "model": "claude-fable-5",
+        "cost": 16.78
+      }
+    ]
   },
   {
     "date": "2026-07-10",
-    "count": 0,
-    "level": 0
+    "count": 5.61,
+    "level": 1,
+    "inputTokens": 6,
+    "outputTokens": 3176,
+    "totalTokens": 520729,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-fable-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5",
+        "cost": 5.61
+      }
+    ]
   },
   {
     "date": "2026-07-11",
@@ -3118,23 +3276,80 @@
   },
   {
     "date": "2026-07-15",
-    "count": 0,
-    "level": 0
+    "count": 16.4,
+    "level": 1,
+    "inputTokens": 8351,
+    "outputTokens": 56860,
+    "totalTokens": 13564738,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 16.4
+      }
+    ]
   },
   {
     "date": "2026-07-16",
-    "count": 0,
-    "level": 0
+    "count": 27.66,
+    "level": 1,
+    "inputTokens": 45,
+    "outputTokens": 117841,
+    "totalTokens": 8099292,
+    "cacheHitRate": 86,
+    "modelsUsed": [
+      "claude-fable-5",
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5",
+        "cost": 19.95
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 7.71
+      }
+    ]
   },
   {
     "date": "2026-07-17",
-    "count": 0,
-    "level": 0
+    "count": 27.56,
+    "level": 1,
+    "inputTokens": 48,
+    "outputTokens": 22585,
+    "totalTokens": 8069629,
+    "cacheHitRate": 88,
+    "modelsUsed": [
+      "claude-fable-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5",
+        "cost": 27.56
+      }
+    ]
   },
   {
     "date": "2026-07-18",
-    "count": 0,
-    "level": 0
+    "count": 6.26,
+    "level": 1,
+    "inputTokens": 6,
+    "outputTokens": 2615,
+    "totalTokens": 584386,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-fable-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5",
+        "cost": 6.26
+      }
+    ]
   },
   {
     "date": "2026-07-19",
@@ -3153,13 +3368,39 @@
   },
   {
     "date": "2026-07-22",
-    "count": 0,
-    "level": 0
+    "count": 6.39,
+    "level": 1,
+    "inputTokens": 24,
+    "outputTokens": 25479,
+    "totalTokens": 4380669,
+    "cacheHitRate": 91,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 6.39
+      }
+    ]
   },
   {
     "date": "2026-07-23",
-    "count": 0,
-    "level": 0
+    "count": 13.64,
+    "level": 1,
+    "inputTokens": 12,
+    "outputTokens": 10505,
+    "totalTokens": 1223420,
+    "cacheHitRate": 48,
+    "modelsUsed": [
+      "claude-fable-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5",
+        "cost": 13.64
+      }
+    ]
   },
   {
     "date": "2026-07-24",
@@ -3168,13 +3409,39 @@
   },
   {
     "date": "2026-07-25",
-    "count": 0,
-    "level": 0
+    "count": 4.11,
+    "level": 1,
+    "inputTokens": 5,
+    "outputTokens": 6200,
+    "totalTokens": 1080417,
+    "cacheHitRate": 66,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 4.11
+      }
+    ]
   },
   {
     "date": "2026-07-26",
-    "count": 0,
-    "level": 0
+    "count": 3.67,
+    "level": 1,
+    "inputTokens": 2,
+    "outputTokens": 2112,
+    "totalTokens": 364331,
+    "cacheHitRate": 0,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 3.67
+      }
+    ]
   },
   {
     "date": "2026-07-27",
@@ -3183,18 +3450,62 @@
   },
   {
     "date": "2026-07-28",
-    "count": 0,
-    "level": 0
+    "count": 12.8,
+    "level": 1,
+    "inputTokens": 11,
+    "outputTokens": 26381,
+    "totalTokens": 2303240,
+    "cacheHitRate": 49,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 12.8
+      }
+    ]
   },
   {
     "date": "2026-07-29",
-    "count": 0,
-    "level": 0
+    "count": 13.67,
+    "level": 1,
+    "inputTokens": 30,
+    "outputTokens": 46045,
+    "totalTokens": 4664443,
+    "cacheHitRate": 77,
+    "modelsUsed": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 8.33
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 5.34
+      }
+    ]
   },
   {
     "date": "2026-07-30",
-    "count": 0,
-    "level": 0
+    "count": 3.93,
+    "level": 1,
+    "inputTokens": 6,
+    "outputTokens": 9211,
+    "totalTokens": 707120,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 3.93
+      }
+    ]
   },
   {
     "date": "2026-07-31",
@@ -3213,37 +3524,2545 @@
   },
   {
     "date": "2026-08-03",
-    "count": 0,
-    "level": 0
+    "count": 26.94,
+    "level": 1,
+    "inputTokens": 100,
+    "outputTokens": 90991,
+    "totalTokens": 18989521,
+    "cacheHitRate": 92,
+    "modelsUsed": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 22.73
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 4.21
+      }
+    ]
   },
   {
     "date": "2026-08-04",
-    "count": 0,
-    "level": 0
+    "count": 14.35,
+    "level": 1,
+    "inputTokens": 29,
+    "outputTokens": 67575,
+    "totalTokens": 6208952,
+    "cacheHitRate": 84,
+    "modelsUsed": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 8.43
+      },
+      {
+        "model": "claude-opus-5",
+        "cost": 5.92
+      }
+    ]
   },
   {
     "date": "2026-08-05",
-    "count": 0,
-    "level": 0
+    "count": 21.75,
+    "level": 1,
+    "inputTokens": 35,
+    "outputTokens": 75502,
+    "totalTokens": 9827357,
+    "cacheHitRate": 84,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 21.75
+      }
+    ]
   },
   {
     "date": "2026-08-06",
-    "count": 0,
-    "level": 0
+    "count": 28.3,
+    "level": 1,
+    "inputTokens": 2537,
+    "outputTokens": 129762,
+    "totalTokens": 22704357,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 28.3
+      }
+    ]
   },
   {
     "date": "2026-08-07",
-    "count": 0,
-    "level": 0
+    "count": 8.17,
+    "level": 1,
+    "inputTokens": 21,
+    "outputTokens": 10654,
+    "totalTokens": 4246972,
+    "cacheHitRate": 86,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 8.17
+      }
+    ]
   },
   {
     "date": "2026-08-08",
-    "count": 0,
-    "level": 0
+    "count": 5.96,
+    "level": 1,
+    "inputTokens": 4,
+    "outputTokens": 4445,
+    "totalTokens": 1116663,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 5.96
+      }
+    ]
   },
   {
     "date": "2026-08-09",
     "count": 0,
     "level": 0
+  },
+  {
+    "date": "2026-08-10",
+    "count": 30.48,
+    "level": 1,
+    "inputTokens": 69,
+    "outputTokens": 46087,
+    "totalTokens": 16110122,
+    "cacheHitRate": 86,
+    "modelsUsed": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 24.2
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 6.28
+      }
+    ]
+  },
+  {
+    "date": "2026-08-11",
+    "count": 9.35,
+    "level": 1,
+    "inputTokens": 24,
+    "outputTokens": 23836,
+    "totalTokens": 5178589,
+    "cacheHitRate": 87,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 9.35
+      }
+    ]
+  },
+  {
+    "date": "2026-08-12",
+    "count": 7.06,
+    "level": 1,
+    "inputTokens": 5,
+    "outputTokens": 3633,
+    "totalTokens": 1329854,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 7.06
+      }
+    ]
+  },
+  {
+    "date": "2026-08-13",
+    "count": 13.29,
+    "level": 1,
+    "inputTokens": 10,
+    "outputTokens": 10084,
+    "totalTokens": 2589236,
+    "cacheHitRate": 52,
+    "modelsUsed": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 7.59
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 5.7
+      }
+    ]
+  },
+  {
+    "date": "2026-08-14",
+    "count": 16.71,
+    "level": 1,
+    "inputTokens": 26,
+    "outputTokens": 16839,
+    "totalTokens": 6227136,
+    "cacheHitRate": 78,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 16.71
+      }
+    ]
+  },
+  {
+    "date": "2026-08-15",
+    "count": 10.32,
+    "level": 1,
+    "inputTokens": 27,
+    "outputTokens": 13236,
+    "totalTokens": 6398565,
+    "cacheHitRate": 89,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 10.32
+      }
+    ]
+  },
+  {
+    "date": "2026-08-16",
+    "count": 9.47,
+    "level": 1,
+    "inputTokens": 12,
+    "outputTokens": 20371,
+    "totalTokens": 3713114,
+    "cacheHitRate": 80,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 9.47
+      }
+    ]
+  },
+  {
+    "date": "2026-08-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-18",
+    "count": 39.64,
+    "level": 1,
+    "inputTokens": 102,
+    "outputTokens": 79455,
+    "totalTokens": 30274870,
+    "cacheHitRate": 92,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 39.64
+      }
+    ]
+  },
+  {
+    "date": "2026-08-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-20",
+    "count": 11.48,
+    "level": 1,
+    "inputTokens": 18,
+    "outputTokens": 16605,
+    "totalTokens": 5957887,
+    "cacheHitRate": 86,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 11.48
+      }
+    ]
+  },
+  {
+    "date": "2026-08-21",
+    "count": 33.37,
+    "level": 1,
+    "inputTokens": 55,
+    "outputTokens": 44370,
+    "totalTokens": 19280062,
+    "cacheHitRate": 88,
+    "modelsUsed": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 27.61
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 5.76
+      }
+    ]
+  },
+  {
+    "date": "2026-08-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-24",
+    "count": 9.66,
+    "level": 1,
+    "inputTokens": 5,
+    "outputTokens": 2050,
+    "totalTokens": 1831542,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 9.66
+      }
+    ]
+  },
+  {
+    "date": "2026-08-25",
+    "count": 21.17,
+    "level": 1,
+    "inputTokens": 18,
+    "outputTokens": 12119,
+    "totalTokens": 6473897,
+    "cacheHitRate": 71,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 21.17
+      }
+    ]
+  },
+  {
+    "date": "2026-08-26",
+    "count": 18.01,
+    "level": 1,
+    "inputTokens": 16,
+    "outputTokens": 31541,
+    "totalTokens": 5209193,
+    "cacheHitRate": 70,
+    "modelsUsed": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 10.43
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 7.58
+      }
+    ]
+  },
+  {
+    "date": "2026-08-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-28",
+    "count": 21.7,
+    "level": 1,
+    "inputTokens": 17,
+    "outputTokens": 14736,
+    "totalTokens": 6644315,
+    "cacheHitRate": 71,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 21.7
+      }
+    ]
+  },
+  {
+    "date": "2026-08-29",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-08-31",
+    "count": 10.23,
+    "level": 1,
+    "inputTokens": 5,
+    "outputTokens": 4661,
+    "totalTokens": 1926925,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 10.23
+      }
+    ]
+  },
+  {
+    "date": "2026-09-01",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-02",
+    "count": 6.92,
+    "level": 1,
+    "inputTokens": 6,
+    "outputTokens": 10501,
+    "totalTokens": 1818153,
+    "cacheHitRate": 66,
+    "modelsUsed": [
+      "claude-opus-4-8"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-8",
+        "cost": 6.92
+      }
+    ]
+  },
+  {
+    "date": "2026-09-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-10",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-15",
+    "count": 3.63,
+    "level": 1,
+    "inputTokens": 19,
+    "outputTokens": 3236,
+    "totalTokens": 1233318,
+    "cacheHitRate": 75,
+    "modelsUsed": [
+      "claude-opus-4-7"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-4-7",
+        "cost": 3.63
+      }
+    ]
+  },
+  {
+    "date": "2026-09-16",
+    "count": 38.82,
+    "level": 1,
+    "inputTokens": 604,
+    "outputTokens": 91244,
+    "totalTokens": 6483879,
+    "cacheHitRate": 61,
+    "modelsUsed": [
+      "claude-fable-5-1",
+      "claude-haiku-4-5-20251001",
+      "claude-opus-4-7",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-1",
+        "cost": 26.74
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 6.27
+      },
+      {
+        "model": "claude-opus-4-7",
+        "cost": 3.17
+      },
+      {
+        "model": "claude-opus-5",
+        "cost": 2.16
+      },
+      {
+        "model": "claude-sonnet-5",
+        "cost": 0.38
+      },
+      {
+        "model": "claude-haiku-4-5-20251001",
+        "cost": 0.1
+      }
+    ]
+  },
+  {
+    "date": "2026-09-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-18",
+    "count": 2.52,
+    "level": 1,
+    "inputTokens": 20,
+    "outputTokens": 13927,
+    "totalTokens": 1474752,
+    "cacheHitRate": 90,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 2.52
+      }
+    ]
+  },
+  {
+    "date": "2026-09-19",
+    "count": 4.06,
+    "level": 1,
+    "inputTokens": 16,
+    "outputTokens": 7133,
+    "totalTokens": 1346046,
+    "cacheHitRate": 75,
+    "modelsUsed": [
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 4.06
+      }
+    ]
+  },
+  {
+    "date": "2026-09-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-21",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-22",
+    "count": 6.06,
+    "level": 1,
+    "inputTokens": 796,
+    "outputTokens": 19953,
+    "totalTokens": 4329766,
+    "cacheHitRate": 93,
+    "modelsUsed": [
+      "claude-fable-5-1",
+      "claude-opus-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5",
+        "cost": 3.14
+      },
+      {
+        "model": "claude-fable-5-1",
+        "cost": 2.92
+      }
+    ]
+  },
+  {
+    "date": "2026-09-23",
+    "count": 20.82,
+    "level": 1,
+    "inputTokens": 882,
+    "outputTokens": 56499,
+    "totalTokens": 8092367,
+    "cacheHitRate": 90,
+    "modelsUsed": [
+      "claude-fable-5-1"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-1",
+        "cost": 20.82
+      }
+    ]
+  },
+  {
+    "date": "2026-09-24",
+    "count": 10.68,
+    "level": 1,
+    "inputTokens": 130,
+    "outputTokens": 60317,
+    "totalTokens": 16228963,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 8.2
+      },
+      {
+        "model": "claude-sonnet-5",
+        "cost": 2.48
+      }
+    ]
+  },
+  {
+    "date": "2026-09-25",
+    "count": 6.72,
+    "level": 1,
+    "inputTokens": 6,
+    "outputTokens": 2925,
+    "totalTokens": 1090444,
+    "cacheHitRate": 16,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 5.99
+      },
+      {
+        "model": "claude-sonnet-5",
+        "cost": 0.73
+      }
+    ]
+  },
+  {
+    "date": "2026-09-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-27",
+    "count": 8.19,
+    "level": 1,
+    "inputTokens": 22,
+    "outputTokens": 21220,
+    "totalTokens": 8415805,
+    "cacheHitRate": 91,
+    "modelsUsed": [
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 8.19
+      }
+    ]
+  },
+  {
+    "date": "2026-09-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-09-29",
+    "count": 2.91,
+    "level": 1,
+    "inputTokens": 102,
+    "outputTokens": 15714,
+    "totalTokens": 9817979,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-sonnet-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5",
+        "cost": 2.91
+      }
+    ]
+  },
+  {
+    "date": "2026-09-30",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-01",
+    "count": 2.61,
+    "level": 1,
+    "inputTokens": 72,
+    "outputTokens": 11683,
+    "totalTokens": 8022779,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-sonnet-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5",
+        "cost": 2.61
+      }
+    ]
+  },
+  {
+    "date": "2026-10-02",
+    "count": 181.23,
+    "level": 1,
+    "inputTokens": 2544,
+    "outputTokens": 1821315,
+    "totalTokens": 684024531,
+    "cacheHitRate": 99,
+    "modelsUsed": [
+      "claude-sonnet-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5",
+        "cost": 181.23
+      }
+    ]
+  },
+  {
+    "date": "2026-10-03",
+    "count": 180.2,
+    "level": 1,
+    "inputTokens": 2040,
+    "outputTokens": 3125590,
+    "totalTokens": 551958603,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-sonnet-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 150.97
+      },
+      {
+        "model": "claude-sonnet-5",
+        "cost": 29.23
+      }
+    ]
+  },
+  {
+    "date": "2026-10-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-05",
+    "count": 66.15,
+    "level": 1,
+    "inputTokens": 1002,
+    "outputTokens": 517053,
+    "totalTokens": 175055538,
+    "cacheHitRate": 96,
+    "modelsUsed": [
+      "claude-fable-5-1",
+      "claude-opus-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 57.38
+      },
+      {
+        "model": "claude-fable-5-1",
+        "cost": 5.9
+      },
+      {
+        "model": "claude-opus-5",
+        "cost": 2.88
+      }
+    ]
+  },
+  {
+    "date": "2026-10-06",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-07",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-08",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-10",
+    "count": 7.94,
+    "level": 1,
+    "inputTokens": 80,
+    "outputTokens": 16958,
+    "totalTokens": 26097400,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 7.94
+      }
+    ]
+  },
+  {
+    "date": "2026-10-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-13",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-15",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-18",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-19",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-20",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-21",
+    "count": 5.01,
+    "level": 1,
+    "inputTokens": 58,
+    "outputTokens": 13511,
+    "totalTokens": 20579184,
+    "cacheHitRate": 96,
+    "modelsUsed": [
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 5.01
+      }
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-23",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-24",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-25",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-26",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-28",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-10-29",
+    "count": 2.37,
+    "level": 1,
+    "inputTokens": 162,
+    "outputTokens": 5253,
+    "totalTokens": 555868,
+    "cacheHitRate": 82,
+    "modelsUsed": [
+      "claude-fable-5-1"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-1",
+        "cost": 2.37
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "count": 6.52,
+    "level": 1,
+    "inputTokens": 84,
+    "outputTokens": 29753,
+    "totalTokens": 31746757,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 6.52
+      }
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "count": 138.01,
+    "level": 1,
+    "inputTokens": 4730,
+    "outputTokens": 786585,
+    "totalTokens": 405550348,
+    "cacheHitRate": 99,
+    "modelsUsed": [
+      "claude-fable-5-1",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 95.98
+      },
+      {
+        "model": "claude-fable-5-1",
+        "cost": 39.72
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 2.29
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "count": 1.04,
+    "level": 1,
+    "inputTokens": 12,
+    "outputTokens": 6211,
+    "totalTokens": 575571,
+    "cacheHitRate": 82,
+    "modelsUsed": [
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 1.04
+      }
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-03",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-04",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-05",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-06",
+    "count": 4.57,
+    "level": 1,
+    "inputTokens": 30,
+    "outputTokens": 4604,
+    "totalTokens": 1416747,
+    "cacheHitRate": 86,
+    "modelsUsed": [
+      "claude-fable-5-1"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-1",
+        "cost": 4.57
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "count": 22.86,
+    "level": 1,
+    "inputTokens": 1856,
+    "outputTokens": 145700,
+    "totalTokens": 19411422,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-fable-5-1",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-1",
+        "cost": 19.42
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 2.17
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 1.25
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "count": 0.67,
+    "level": 1,
+    "inputTokens": 4,
+    "outputTokens": 2265,
+    "totalTokens": 316651,
+    "cacheHitRate": 50,
+    "modelsUsed": [
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.67
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-10",
+    "count": 0.88,
+    "level": 1,
+    "inputTokens": 10,
+    "outputTokens": 2387,
+    "totalTokens": 458274,
+    "cacheHitRate": 79,
+    "modelsUsed": [
+      "claude-opus-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 0.88
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-12",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-13",
+    "count": 4.22,
+    "level": 1,
+    "inputTokens": 150,
+    "outputTokens": 17869,
+    "totalTokens": 4900777,
+    "cacheHitRate": 91,
+    "modelsUsed": [
+      "claude-fable-5-1",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-1",
+        "cost": 2.23
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 1.99
+      }
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-15",
+    "count": 4.39,
+    "level": 1,
+    "inputTokens": 100,
+    "outputTokens": 4037,
+    "totalTokens": 346095,
+    "cacheHitRate": 31,
+    "modelsUsed": [
+      "claude-fable-5-1",
+      "claude-haiku-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-1",
+        "cost": 4.39
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-17",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-11-18",
+    "count": 1.51,
+    "level": 1,
+    "inputTokens": 40,
+    "outputTokens": 13334,
+    "totalTokens": 4385840,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 1.51
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "count": 1.85,
+    "level": 1,
+    "inputTokens": 42,
+    "outputTokens": 19736,
+    "totalTokens": 5600001,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 1.85
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "count": 321.42,
+    "level": 1,
+    "inputTokens": 8034,
+    "outputTokens": 3493753,
+    "totalTokens": 818688840,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 307.51
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 13.9
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "count": 272.11,
+    "level": 1,
+    "inputTokens": 7612,
+    "outputTokens": 3565396,
+    "totalTokens": 596305472,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 265.76
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 6.35
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "count": 79.32,
+    "level": 1,
+    "inputTokens": 1450,
+    "outputTokens": 762709,
+    "totalTokens": 217138050,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-4-6",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 71.62
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 4.59
+      },
+      {
+        "model": "claude-sonnet-4-6",
+        "cost": 2.93
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.18
+      }
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "count": 1.04,
+    "level": 1,
+    "inputTokens": 32,
+    "outputTokens": 8938,
+    "totalTokens": 1668535,
+    "cacheHitRate": 89,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.7
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 0.34
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "count": 36.41,
+    "level": 1,
+    "inputTokens": 882,
+    "outputTokens": 525872,
+    "totalTokens": 74469952,
+    "cacheHitRate": 96,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 16.85
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 9.93
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 9.6
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "count": 11.31,
+    "level": 1,
+    "inputTokens": 152,
+    "outputTokens": 36322,
+    "totalTokens": 14753953,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 5.53
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 5.17
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.62
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "count": 31.25,
+    "level": 1,
+    "inputTokens": 592,
+    "outputTokens": 231237,
+    "totalTokens": 58917505,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 20.88
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 9.04
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 1.32
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "count": 38.65,
+    "level": 1,
+    "inputTokens": 562,
+    "outputTokens": 255172,
+    "totalTokens": 109480027,
+    "cacheHitRate": 99,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 29.73
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 7.96
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.96
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "count": 44.85,
+    "level": 1,
+    "inputTokens": 648,
+    "outputTokens": 241125,
+    "totalTokens": 160261442,
+    "cacheHitRate": 99,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 22.17
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 15.96
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 6.72
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "count": 271.7,
+    "level": 1,
+    "inputTokens": 188909,
+    "outputTokens": 2757935,
+    "totalTokens": 687324216,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 255.23
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 8.99
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 7.47
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "count": 52.15,
+    "level": 1,
+    "inputTokens": 696,
+    "outputTokens": 228352,
+    "totalTokens": 76336401,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 49.28
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 2.87
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "count": 31.67,
+    "level": 1,
+    "inputTokens": 730,
+    "outputTokens": 203260,
+    "totalTokens": 50303724,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 25.66
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 6.01
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "count": 30.46,
+    "level": 1,
+    "inputTokens": 734,
+    "outputTokens": 209108,
+    "totalTokens": 48586322,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 27.19
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 3.27
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "count": 45.63,
+    "level": 1,
+    "inputTokens": 1156,
+    "outputTokens": 401159,
+    "totalTokens": 79885964,
+    "cacheHitRate": 94,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 35.01
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 10.62
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "count": 16.38,
+    "level": 1,
+    "inputTokens": 430,
+    "outputTokens": 111702,
+    "totalTokens": 20900268,
+    "cacheHitRate": 93,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 15.78
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.6
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "count": 29.97,
+    "level": 1,
+    "inputTokens": 848,
+    "outputTokens": 302395,
+    "totalTokens": 58380579,
+    "cacheHitRate": 95,
+    "modelsUsed": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 21.19
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 8.78
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "count": 92.07,
+    "level": 1,
+    "inputTokens": 2596,
+    "outputTokens": 812954,
+    "totalTokens": 246333233,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 84.39
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 7.67
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "count": 208.62,
+    "level": 1,
+    "inputTokens": 3519146,
+    "outputTokens": 1704766,
+    "totalTokens": 341690527,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 115.22
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 81.39
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 11.95
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.07
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "count": 180.81,
+    "level": 1,
+    "inputTokens": 4049562,
+    "outputTokens": 1512694,
+    "totalTokens": 316002987,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 122.62
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 54.74
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 3.45
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "count": 262.86,
+    "level": 1,
+    "inputTokens": 4188928,
+    "outputTokens": 2726403,
+    "totalTokens": 617204628,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-4-8",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 151.68
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 47.65
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 39.89
+      },
+      {
+        "model": "claude-opus-4-8",
+        "cost": 23.65
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "count": 97.69,
+    "level": 1,
+    "inputTokens": 1190704,
+    "outputTokens": 819739,
+    "totalTokens": 188810332,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 56.23
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 31.84
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 9.62
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "count": 72.34,
+    "level": 1,
+    "inputTokens": 752590,
+    "outputTokens": 534195,
+    "totalTokens": 149944793,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 58.17
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 11.74
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 2.41
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "count": 437.81,
+    "level": 1,
+    "inputTokens": 7125547,
+    "outputTokens": 3705101,
+    "totalTokens": 840109793,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 256.8
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 150.36
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 27.13
+      },
+      {
+        "model": "claude-opus-5",
+        "cost": 3.49
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "count": 371.53,
+    "level": 1,
+    "inputTokens": 7655266,
+    "outputTokens": 3117184,
+    "totalTokens": 524761561,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 237.95
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 115
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 18.57
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.02
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "count": 616.87,
+    "level": 1,
+    "inputTokens": 12888405,
+    "outputTokens": 5250143,
+    "totalTokens": 794415130,
+    "cacheHitRate": 96,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 429.92
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 132.2
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 54.69
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.06
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "count": 275.95,
+    "level": 1,
+    "inputTokens": 5278246,
+    "outputTokens": 1587824,
+    "totalTokens": 375019258,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 212.55
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 55.15
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 8.23
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.02
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "count": 337.2,
+    "level": 1,
+    "inputTokens": 5310707,
+    "outputTokens": 2323374,
+    "totalTokens": 593406629,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 187.15
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 135.47
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 14.33
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.25
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "count": 100.69,
+    "level": 1,
+    "inputTokens": 901563,
+    "outputTokens": 602917,
+    "totalTokens": 186388587,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 78.12
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 19.96
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 2.61
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "count": 188.92,
+    "level": 1,
+    "inputTokens": 644610,
+    "outputTokens": 1114155,
+    "totalTokens": 568445529,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 145.95
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 22.32
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 20.64
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "count": 304.47,
+    "level": 1,
+    "inputTokens": 4111307,
+    "outputTokens": 1993122,
+    "totalTokens": 630534628,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 209.94
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 90.96
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 3.56
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "count": 327.85,
+    "level": 1,
+    "inputTokens": 989483,
+    "outputTokens": 2369295,
+    "totalTokens": 836691601,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 316.55
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 9.21
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 2.01
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.08
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "count": 331.56,
+    "level": 1,
+    "inputTokens": 3401470,
+    "outputTokens": 2861741,
+    "totalTokens": 654110370,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 249.61
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 62.78
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 19.14
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "count": 126.47,
+    "level": 1,
+    "inputTokens": 366863,
+    "outputTokens": 678625,
+    "totalTokens": 373382518,
+    "cacheHitRate": 99,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-5"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 113.9
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 5.13
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 3.76
+      },
+      {
+        "model": "claude-opus-5-6",
+        "cost": 3.68
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "count": 215.54,
+    "level": 1,
+    "inputTokens": 1761426,
+    "outputTokens": 1388706,
+    "totalTokens": 564570420,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-5",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 96.79
+      },
+      {
+        "model": "claude-opus-5-6",
+        "cost": 83.35
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 18.77
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 10.52
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 6.11
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "count": 569.21,
+    "level": 1,
+    "inputTokens": 14736901,
+    "outputTokens": 4525918,
+    "totalTokens": 916704251,
+    "cacheHitRate": 96,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 252.25
+      },
+      {
+        "model": "claude-opus-5-6",
+        "cost": 143.15
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 108.84
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 64.91
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.05
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "count": 3568.71,
+    "level": 4,
+    "inputTokens": 118502728,
+    "outputTokens": 31344841,
+    "totalTokens": 3175496765,
+    "cacheHitRate": 90,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 1716.05
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 1441.81
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 344.12
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 66.25
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.48
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "count": 21.72,
+    "level": 1,
+    "inputTokens": 560,
+    "outputTokens": 88698,
+    "totalTokens": 71577288,
+    "cacheHitRate": 99,
+    "modelsUsed": [
+      "claude-opus-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 21.72
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "count": 0,
+    "level": 0
+  },
+  {
+    "date": "2026-12-28",
+    "count": 942.99,
+    "level": 2,
+    "inputTokens": 17914891,
+    "outputTokens": 8258690,
+    "totalTokens": 984924228,
+    "cacheHitRate": 91,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 653.92
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 196.18
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 92.8
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.09
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "count": 673.66,
+    "level": 1,
+    "inputTokens": 10139845,
+    "outputTokens": 5421943,
+    "totalTokens": 785169000,
+    "cacheHitRate": 91,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 552.69
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 105.22
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 15.59
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.17
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "count": 221.86,
+    "level": 1,
+    "inputTokens": 2795945,
+    "outputTokens": 1481031,
+    "totalTokens": 492592636,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 182.83
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 29.79
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 9.07
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.16
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "count": 80.73,
+    "level": 1,
+    "inputTokens": 611406,
+    "outputTokens": 572523,
+    "totalTokens": 186346872,
+    "cacheHitRate": 98,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 73.63
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 7.1
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.01
+      }
+    ]
   }
 ]
