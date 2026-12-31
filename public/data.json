@@ -6308,19 +6308,19 @@
   },
   {
     "date": "2027-01-01",
-    "count": 1.75,
+    "count": 2.36,
     "level": 1,
-    "inputTokens": 46,
-    "outputTokens": 10648,
-    "totalTokens": 4521281,
-    "cacheHitRate": 98,
+    "inputTokens": 54,
+    "outputTokens": 11522,
+    "totalTokens": 4943516,
+    "cacheHitRate": 97,
     "modelsUsed": [
       "claude-opus-5-6"
     ],
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 1.75
+        "cost": 2.36
       }
     ]
   }
