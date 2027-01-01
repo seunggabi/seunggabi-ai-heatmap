@@ -6308,11 +6308,11 @@
   },
   {
     "date": "2027-01-01",
-    "count": 1241.34,
+    "count": 1255.7,
     "level": 1,
-    "inputTokens": 31632402,
-    "outputTokens": 13725501,
-    "totalTokens": 1944241856,
+    "inputTokens": 31860828,
+    "outputTokens": 13860777,
+    "totalTokens": 1966166260,
     "cacheHitRate": 97,
     "modelsUsed": [
       "claude-fable-5-2",
@@ -6325,11 +6325,11 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 746.71
+        "cost": 758.11
       },
       {
         "model": "claude-fable-5-2",
-        "cost": 353.93
+        "cost": 356.89
       },
       {
         "model": "gpt-6.3-astra",
