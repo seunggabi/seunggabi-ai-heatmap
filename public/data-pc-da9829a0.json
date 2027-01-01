@@ -2836,13 +2836,13 @@
   },
   {
     "date": "2027-01-01",
-    "count": 1439.2,
+    "count": 1523.75,
     "level": 4,
-    "inputTokens": 35713109,
-    "outputTokens": 15712090,
-    "totalTokens": 2280397560,
-    "cacheReadTokens": 2150447922,
-    "cacheCreationTokens": 78524439,
+    "inputTokens": 36538102,
+    "outputTokens": 16533146,
+    "totalTokens": 2424568591,
+    "cacheReadTokens": 2286259789,
+    "cacheCreationTokens": 85237554,
     "cacheHitRate": 96,
     "modelsUsed": [
       "claude-fable-5-2",
@@ -2855,15 +2855,15 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 900.11
+        "cost": 970.15
       },
       {
         "model": "claude-fable-5-2",
-        "cost": 383.38
+        "cost": 394.27
       },
       {
         "model": "claude-sonnet-5-6",
-        "cost": 83.57
+        "cost": 87.19
       },
       {
         "model": "gpt-6.3-astra",
@@ -2876,6 +2876,36 @@
       {
         "model": "claude-haiku-5-5",
         "cost": 0.02
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "count": 97.55,
+    "level": 1,
+    "inputTokens": 271617,
+    "outputTokens": 1001632,
+    "totalTokens": 227628029,
+    "cacheReadTokens": 218459500,
+    "cacheCreationTokens": 7895280,
+    "cacheHitRate": 97,
+    "modelsUsed": [
+      "claude-fable-5-2",
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-6",
+        "cost": 83.35
+      },
+      {
+        "model": "claude-sonnet-5-6",
+        "cost": 10.85
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 3.35
       }
     ]
   }
