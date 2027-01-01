@@ -4767,17 +4767,17 @@
     "totalTokens": 8907516,
     "cacheHitRate": 91,
     "modelsUsed": [
-      "claude-sonnet-5-5",
-      "claude-fable-5-1"
+      "claude-fable-5-1",
+      "claude-sonnet-5-5"
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-sonnet-5-5",
-        "cost": 3.85
-      },
-      {
         "model": "claude-fable-5-1",
         "cost": 2.23
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 3.85
       }
     ]
   },
@@ -4910,8 +4910,8 @@
     "totalTokens": 223816176,
     "cacheHitRate": 98,
     "modelsUsed": [
-      "claude-opus-5-5",
       "claude-haiku-5-5",
+      "claude-opus-5-5",
       "claude-sonnet-4-6",
       "claude-sonnet-5-5"
     ],
@@ -4943,12 +4943,16 @@
     "totalTokens": 45243994,
     "cacheHitRate": 93,
     "modelsUsed": [
-      "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-fable-5-2",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 0.7
+      },
       {
         "model": "claude-opus-5-5",
         "cost": 33.33
@@ -4960,10 +4964,6 @@
       {
         "model": "claude-haiku-5-5",
         "cost": 0.06
-      },
-      {
-        "model": "claude-sonnet-5-5",
-        "cost": 0.7
       }
     ]
   },
@@ -4983,12 +4983,12 @@
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-fable-5-2",
-        "cost": 52.64
-      },
-      {
         "model": "claude-opus-5-5",
         "cost": 16.85
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 52.64
       },
       {
         "model": "claude-sonnet-5-5",
@@ -5067,25 +5067,25 @@
     "modelsUsed": [
       "claude-fable-5-2",
       "claude-opus-5-5",
-      "claude-haiku-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
-      {
-        "model": "claude-opus-5-5",
-        "cost": 10.07
-      },
       {
         "model": "claude-fable-5-2",
         "cost": 30.73
       },
       {
-        "model": "claude-haiku-5-5",
-        "cost": 0.02
+        "model": "claude-opus-5-5",
+        "cost": 10.07
       },
       {
         "model": "claude-sonnet-5-5",
         "cost": 0.96
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.02
       }
     ]
   },
@@ -5127,26 +5127,26 @@
     "cacheHitRate": 98,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
-      {
-        "model": "claude-fable-5-2",
-        "cost": 16.64
-      },
       {
         "model": "claude-opus-5-5",
         "cost": 274.38
       },
       {
-        "model": "claude-haiku-5-5",
-        "cost": 0.12
-      },
-      {
         "model": "claude-sonnet-5-5",
         "cost": 8.99
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 16.64
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.12
       }
     ]
   },
@@ -5159,22 +5159,22 @@
     "totalTokens": 476324588,
     "cacheHitRate": 97,
     "modelsUsed": [
-      "claude-fable-5-2",
+      "claude-opus-5-5",
       "claude-sonnet-5-5",
-      "claude-opus-5-5"
+      "claude-fable-5-2"
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-fable-5-2",
-        "cost": 113.06
+        "model": "claude-opus-5-5",
+        "cost": 163.81
       },
       {
         "model": "claude-sonnet-5-5",
         "cost": 4.06
       },
       {
-        "model": "claude-opus-5-5",
-        "cost": 163.81
+        "model": "claude-fable-5-2",
+        "cost": 113.06
       }
     ]
   },
@@ -5187,10 +5187,10 @@
     "totalTokens": 1142806652,
     "cacheHitRate": 98,
     "modelsUsed": [
-      "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-fable-5-2",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5198,12 +5198,12 @@
         "cost": 408.09
       },
       {
-        "model": "claude-fable-5-2",
-        "cost": 94.76
-      },
-      {
         "model": "claude-sonnet-5-5",
         "cost": 11.08
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 94.76
       },
       {
         "model": "claude-haiku-5-5",
@@ -5220,10 +5220,10 @@
     "totalTokens": 727561264,
     "cacheHitRate": 98,
     "modelsUsed": [
-      "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-fable-5-2",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5231,12 +5231,12 @@
         "cost": 259.89
       },
       {
-        "model": "claude-fable-5-2",
-        "cost": 21.97
-      },
-      {
         "model": "claude-sonnet-5-5",
         "cost": 10.49
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 21.97
       },
       {
         "model": "claude-haiku-5-5",
@@ -5253,10 +5253,10 @@
     "totalTokens": 291672864,
     "cacheHitRate": 96,
     "modelsUsed": [
-      "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-fable-5-2",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5286,10 +5286,10 @@
     "totalTokens": 864521225,
     "cacheHitRate": 98,
     "modelsUsed": [
-      "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-fable-5-2",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5319,10 +5319,10 @@
     "totalTokens": 274057220,
     "cacheHitRate": 97,
     "modelsUsed": [
-      "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-fable-5-2",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5330,12 +5330,12 @@
         "cost": 102.59
       },
       {
-        "model": "claude-fable-5-2",
-        "cost": 22.38
-      },
-      {
         "model": "claude-sonnet-5-5",
         "cost": 9.66
+      },
+      {
+        "model": "claude-fable-5-2",
+        "cost": 22.38
       },
       {
         "model": "claude-haiku-5-5",
@@ -5352,10 +5352,10 @@
     "totalTokens": 515124137,
     "cacheHitRate": 98,
     "modelsUsed": [
-      "claude-fable-5-2",
       "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-fable-5-2"
     ],
     "modelBreakdowns": [
       {
@@ -5363,16 +5363,16 @@
         "cost": 180.71
       },
       {
-        "model": "claude-fable-5-2",
-        "cost": 19.72
+        "model": "claude-sonnet-5-5",
+        "cost": 7.67
       },
       {
         "model": "claude-haiku-5-5",
         "cost": 0.11
       },
       {
-        "model": "claude-sonnet-5-5",
-        "cost": 7.67
+        "model": "claude-fable-5-2",
+        "cost": 19.72
       }
     ]
   },
@@ -5392,12 +5392,12 @@
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-opus-5-5",
-        "cost": 265.25
-      },
-      {
         "model": "claude-fable-5-2",
         "cost": 139.87
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 265.25
       },
       {
         "model": "claude-sonnet-5-5",
@@ -5419,9 +5419,9 @@
     "cacheHitRate": 98,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5452,10 +5452,10 @@
     "cacheHitRate": 98,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-haiku-5-5",
+      "claude-opus-4-8",
       "claude-opus-5-5",
       "claude-sonnet-5-5",
-      "claude-opus-4-8"
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5471,12 +5471,12 @@
         "cost": 43.76
       },
       {
-        "model": "claude-haiku-5-5",
-        "cost": 0.11
-      },
-      {
         "model": "claude-opus-4-8",
         "cost": 23.92
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.11
       }
     ]
   },
@@ -5490,9 +5490,9 @@
     "cacheHitRate": 97,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
@@ -5556,12 +5556,16 @@
     "cacheHitRate": 97,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-sonnet-5-5",
       "claude-haiku-5-5",
+      "claude-opus-5",
       "claude-opus-5-5",
-      "claude-opus-5"
+      "claude-sonnet-5-5"
     ],
     "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 271.33
+      },
       {
         "model": "claude-fable-5-2",
         "cost": 157.96
@@ -5571,16 +5575,12 @@
         "cost": 29.11
       },
       {
-        "model": "claude-opus-5-5",
-        "cost": 271.33
+        "model": "claude-opus-5",
+        "cost": 3.49
       },
       {
         "model": "claude-haiku-5-5",
         "cost": 0.05
-      },
-      {
-        "model": "claude-opus-5",
-        "cost": 3.49
       }
     ]
   },
@@ -5593,16 +5593,12 @@
     "totalTokens": 703826773,
     "cacheHitRate": 97,
     "modelsUsed": [
-      "claude-sonnet-5-5",
       "claude-fable-5-2",
       "claude-haiku-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
     ],
     "modelBreakdowns": [
-      {
-        "model": "claude-sonnet-5-5",
-        "cost": 28.8
-      },
       {
         "model": "claude-fable-5-2",
         "cost": 293.89
@@ -5610,6 +5606,10 @@
       {
         "model": "claude-opus-5-5",
         "cost": 152.63
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 28.8
       },
       {
         "model": "claude-haiku-5-5",
@@ -5633,12 +5633,12 @@
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-opus-5-5",
-        "cost": 262.61
-      },
-      {
         "model": "claude-fable-5-2",
         "cost": 476
+      },
+      {
+        "model": "claude-opus-5-5",
+        "cost": 262.61
       },
       {
         "model": "claude-sonnet-5-5",
@@ -5660,11 +5660,15 @@
     "cacheHitRate": 97,
     "modelsUsed": [
       "claude-fable-5-2",
+      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5",
-      "claude-haiku-5-5"
+      "claude-sonnet-5-5"
     ],
     "modelBreakdowns": [
+      {
+        "model": "claude-fable-5-2",
+        "cost": 252.74
+      },
       {
         "model": "claude-opus-5-5",
         "cost": 166.21
@@ -5672,10 +5676,6 @@
       {
         "model": "claude-sonnet-5-5",
         "cost": 90.93
-      },
-      {
-        "model": "claude-fable-5-2",
-        "cost": 252.74
       },
       {
         "model": "claude-haiku-5-5",
@@ -5703,12 +5703,12 @@
         "cost": 268.63
       },
       {
-        "model": "claude-sonnet-5-5",
-        "cost": 49.7
-      },
-      {
         "model": "claude-fable-5-2",
         "cost": 147.85
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 49.7
       },
       {
         "model": "claude-haiku-5-5",
@@ -5731,16 +5731,16 @@
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-sonnet-5-5",
-        "cost": 74.64
-      },
-      {
         "model": "claude-opus-5-5",
         "cost": 149.81
       },
       {
         "model": "claude-fable-5-2",
         "cost": 30.8
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 74.64
       }
     ]
   },
@@ -5754,18 +5754,18 @@
     "cacheHitRate": 98,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5"
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-sonnet-5-5",
-        "cost": 103.13
-      },
-      {
         "model": "claude-opus-5-5",
         "cost": 199.99
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 103.13
       },
       {
         "model": "claude-fable-5-2",
@@ -5787,15 +5787,11 @@
     "cacheHitRate": 98,
     "modelsUsed": [
       "claude-fable-5-2",
+      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5",
-      "claude-haiku-5-5"
+      "claude-sonnet-5-5"
     ],
     "modelBreakdowns": [
-      {
-        "model": "claude-sonnet-5-5",
-        "cost": 57.75
-      },
       {
         "model": "claude-opus-5-5",
         "cost": 233.63
@@ -5803,6 +5799,10 @@
       {
         "model": "claude-fable-5-2",
         "cost": 92.63
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 57.75
       },
       {
         "model": "claude-haiku-5-5",
@@ -5819,16 +5819,12 @@
     "totalTokens": 837212006,
     "cacheHitRate": 98,
     "modelsUsed": [
-      "claude-sonnet-5-5",
       "claude-fable-5-2",
       "claude-haiku-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
     ],
     "modelBreakdowns": [
-      {
-        "model": "claude-sonnet-5-5",
-        "cost": 2.43
-      },
       {
         "model": "claude-opus-5-5",
         "cost": 316.55
@@ -5836,6 +5832,10 @@
       {
         "model": "claude-fable-5-2",
         "cost": 9.21
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 2.43
       },
       {
         "model": "claude-haiku-5-5",
@@ -5853,15 +5853,11 @@
     "cacheHitRate": 97,
     "modelsUsed": [
       "claude-fable-5-2",
+      "claude-haiku-5-5",
       "claude-opus-5-5",
-      "claude-sonnet-5-5",
-      "claude-haiku-5-5"
+      "claude-sonnet-5-5"
     ],
     "modelBreakdowns": [
-      {
-        "model": "claude-sonnet-5-5",
-        "cost": 108.62
-      },
       {
         "model": "claude-opus-5-5",
         "cost": 299.73
@@ -5869,6 +5865,10 @@
       {
         "model": "claude-fable-5-2",
         "cost": 89.71
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "cost": 108.62
       },
       {
         "model": "claude-haiku-5-5",
@@ -5886,28 +5886,28 @@
     "cacheHitRate": 98,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-5",
       "claude-opus-5-6",
       "claude-sonnet-5-5",
+      "claude-haiku-5-5",
       "claude-sonnet-5-6"
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-sonnet-5-5",
-        "cost": 92.64
+        "model": "claude-opus-5-5",
+        "cost": 132.33
       },
       {
-        "model": "claude-opus-5-6",
-        "cost": 75.91
+        "model": "claude-sonnet-5-5",
+        "cost": 92.64
       },
       {
         "model": "claude-fable-5-2",
         "cost": 46.44
       },
       {
-        "model": "claude-opus-5-5",
-        "cost": 132.33
+        "model": "claude-opus-5-6",
+        "cost": 75.91
       },
       {
         "model": "claude-sonnet-5-6",
@@ -5929,14 +5929,18 @@
     "cacheHitRate": 96,
     "modelsUsed": [
       "claude-fable-5-2",
+      "claude-haiku-5-5",
       "claude-opus-5-5",
       "claude-opus-5-6",
+      "claude-sonnet-5-5",
       "claude-sonnet-5-6",
-      "claude-haiku-5-5",
-      "claude-opus-4-8",
-      "claude-sonnet-5-5"
+      "claude-opus-4-8"
     ],
     "modelBreakdowns": [
+      {
+        "model": "claude-opus-5-5",
+        "cost": 128.82
+      },
       {
         "model": "claude-opus-5-6",
         "cost": 518.94
@@ -5946,24 +5950,20 @@
         "cost": 279.89
       },
       {
-        "model": "claude-opus-5-5",
-        "cost": 128.82
+        "model": "claude-sonnet-5-5",
+        "cost": 10.52
       },
       {
         "model": "claude-sonnet-5-6",
         "cost": 12.98
       },
       {
-        "model": "claude-opus-4-8",
-        "cost": 0.22
-      },
-      {
         "model": "claude-haiku-5-5",
         "cost": 0.17
       },
       {
-        "model": "claude-sonnet-5-5",
-        "cost": 10.52
+        "model": "claude-opus-4-8",
+        "cost": 0.22
       }
     ]
   },
@@ -5984,12 +5984,12 @@
     ],
     "modelBreakdowns": [
       {
-        "model": "claude-opus-5-6",
-        "cost": 564.65
-      },
-      {
         "model": "claude-fable-5-2",
         "cost": 905.11
+      },
+      {
+        "model": "claude-opus-5-6",
+        "cost": 564.65
       },
       {
         "model": "claude-opus-5-5",
@@ -6014,12 +6014,12 @@
     "totalTokens": 5606974246,
     "cacheHitRate": 92,
     "modelsUsed": [
-      "claude-opus-5-6",
       "claude-fable-5-2",
       "claude-haiku-5-5",
-      "claude-opus-4-8",
+      "claude-opus-5-5",
+      "claude-opus-5-6",
       "claude-sonnet-5-6",
-      "claude-opus-5-5"
+      "claude-opus-4-8"
     ],
     "modelBreakdowns": [
       {
@@ -6035,16 +6035,16 @@
         "cost": 360.02
       },
       {
-        "model": "claude-opus-4-8",
-        "cost": 11.61
+        "model": "claude-opus-5-5",
+        "cost": 66.25
       },
       {
         "model": "claude-haiku-5-5",
         "cost": 2.13
       },
       {
-        "model": "claude-opus-5-5",
-        "cost": 66.25
+        "model": "claude-opus-4-8",
+        "cost": 11.61
       }
     ]
   },
@@ -6057,9 +6057,9 @@
     "totalTokens": 1411602236,
     "cacheHitRate": 97,
     "modelsUsed": [
-      "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-6",
+      "claude-haiku-5-5",
+      "claude-fable-5-2",
       "claude-sonnet-5-5",
       "claude-sonnet-5-6"
     ],
@@ -6067,6 +6067,10 @@
       {
         "model": "claude-opus-5-6",
         "cost": 431.97
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.37
       },
       {
         "model": "claude-fable-5-2",
@@ -6079,10 +6083,6 @@
       {
         "model": "claude-sonnet-5-5",
         "cost": 0.94
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "cost": 0.37
       }
     ]
   },
@@ -6145,20 +6145,20 @@
         "cost": 313.05
       },
       {
-        "model": "gpt-6.3-astra",
-        "cost": 32.9
-      },
-      {
         "model": "claude-sonnet-5-6",
         "cost": 93.39
       },
       {
-        "model": "gpt-5.6-luna",
-        "cost": 0.54
-      },
-      {
         "model": "claude-haiku-5-5",
         "cost": 0.68
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "cost": 32.9
+      },
+      {
+        "model": "gpt-5.6-luna",
+        "cost": 0.54
       }
     ]
   },
@@ -6174,19 +6174,27 @@
       "claude-fable-5-2",
       "claude-haiku-5-5",
       "claude-opus-5-6",
-      "claude-sonnet-5-5",
       "claude-sonnet-5-6",
+      "claude-sonnet-5-5",
       "gpt-5.6-luna",
       "gpt-6.3-astra"
     ],
     "modelBreakdowns": [
       {
+        "model": "claude-opus-5-6",
+        "cost": 834.52
+      },
+      {
         "model": "claude-fable-5-2",
         "cost": 367.87
       },
       {
-        "model": "claude-opus-5-6",
-        "cost": 834.52
+        "model": "claude-sonnet-5-6",
+        "cost": 18.6
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.53
       },
       {
         "model": "gpt-6.3-astra",
@@ -6197,16 +6205,8 @@
         "cost": 13.03
       },
       {
-        "model": "claude-sonnet-5-6",
-        "cost": 18.6
-      },
-      {
         "model": "gpt-5.6-luna",
         "cost": 0.39
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "cost": 0.53
       }
     ]
   },
@@ -6220,25 +6220,29 @@
     "cacheHitRate": 96,
     "modelsUsed": [
       "claude-fable-5-2",
+      "claude-haiku-5-5",
       "claude-opus-5-6",
-      "claude-sonnet-5-5",
       "claude-sonnet-5-6",
+      "claude-sonnet-5-5",
       "gpt-5.6-luna",
-      "gpt-6.3-astra",
-      "claude-haiku-5-5"
+      "gpt-6.3-astra"
     ],
     "modelBreakdowns": [
-      {
-        "model": "claude-fable-5-2",
-        "cost": 440.04
-      },
       {
         "model": "claude-opus-5-6",
         "cost": 421.35
       },
       {
+        "model": "claude-fable-5-2",
+        "cost": 440.04
+      },
+      {
         "model": "claude-sonnet-5-6",
         "cost": 28.14
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "cost": 0.4
       },
       {
         "model": "gpt-6.3-astra",
@@ -6251,10 +6255,6 @@
       {
         "model": "gpt-5.6-luna",
         "cost": 0.07
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "cost": 0.4
       }
     ]
   },
@@ -6285,20 +6285,20 @@
         "cost": 517.5
       },
       {
-        "model": "claude-sonnet-5-6",
-        "cost": 132.93
-      },
-      {
-        "model": "gpt-6.3-astra",
-        "cost": 7.68
-      },
-      {
         "model": "claude-opus-5-5",
         "cost": 2.01
       },
       {
+        "model": "claude-sonnet-5-6",
+        "cost": 132.93
+      },
+      {
         "model": "claude-haiku-5-5",
         "cost": 1.32
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "cost": 7.68
       },
       {
         "model": "gpt-5.6-luna",
@@ -6308,44 +6308,44 @@
   },
   {
     "date": "2027-01-01",
-    "count": 1033.33,
+    "count": 1036.62,
     "level": 1,
-    "inputTokens": 26655275,
-    "outputTokens": 11200706,
-    "totalTokens": 1581911891,
+    "inputTokens": 26655367,
+    "outputTokens": 11219552,
+    "totalTokens": 1592601223,
     "cacheHitRate": 97,
     "modelsUsed": [
       "claude-fable-5-2",
-      "claude-haiku-5-5",
       "claude-opus-5-6",
       "claude-sonnet-5-6",
+      "claude-haiku-5-5",
       "gpt-5.6-luna",
       "gpt-6.3-astra"
     ],
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 634.01
+        "cost": 637.3
       },
       {
         "model": "claude-fable-5-2",
         "cost": 288.49
       },
       {
-        "model": "gpt-6.3-astra",
-        "cost": 59.87
-      },
-      {
         "model": "claude-sonnet-5-6",
         "cost": 49.44
       },
       {
-        "model": "gpt-5.6-luna",
-        "cost": 1.16
-      },
-      {
         "model": "claude-haiku-5-5",
         "cost": 0.34
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "cost": 59.87
+      },
+      {
+        "model": "gpt-5.6-luna",
+        "cost": 1.16
       }
     ]
   }
