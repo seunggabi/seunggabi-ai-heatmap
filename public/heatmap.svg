@@ -697,6 +697,7 @@
 <rect x="1952" y="100" width="16" height="16" rx="3" fill="#0e4429"><title>2026-12-30 (Wed)&#10;Cost: $895.45&#10;In: 17,383,486 / Out: 7,630,331&#10;Total: 1,259,360,491&#10;Cache hit: 96%&#10;claude-opus-5-6: $421.35&#10;claude-fable-5-2: $440.04&#10;claude-sonnet-5-6: $28.14&#10;claude-haiku-5-5: $0.40&#10;gpt-6.3-astra: $4.96&#10;claude-sonnet-5-5: $0.48&#10;gpt-5.6-luna: $0.07</title></rect>
 <rect x="1952" y="120" width="16" height="16" rx="3" fill="#006d32"><title>2026-12-31 (Thu)&#10;Cost: $2,164.45&#10;In: 42,032,928 / Out: 22,419,621&#10;Total: 3,254,272,990&#10;Cache hit: 95%&#10;claude-opus-5-6: $1,502.86&#10;claude-fable-5-2: $517.50&#10;claude-opus-5-5: $2.01&#10;claude-sonnet-5-6: $132.93&#10;claude-haiku-5-5: $1.32&#10;gpt-6.3-astra: $7.68&#10;gpt-5.6-luna: $0.15</title></rect>
 <rect x="1952" y="140" width="16" height="16" rx="3" fill="#006d32"><title>2027-01-01 (Fri)&#10;Cost: $1,688.94&#10;In: 41,233,993 / Out: 18,276,201&#10;Total: 2,659,254,782&#10;Cache hit: 96%&#10;claude-opus-5-6: $1,049.45&#10;claude-fable-5-2: $461.05&#10;claude-sonnet-5-6: $105.95&#10;claude-haiku-5-5: $0.37&#10;gpt-6.3-astra: $70.91&#10;gpt-5.6-luna: $1.21</title></rect>
+<rect x="1952" y="160" width="16" height="16" rx="3" fill="#161b22"><title>2027-01-02 (Sat)&#10;No data</title></rect>
 <text x="1816" y="205" class="legend-label">Less</text>
 <rect x="1856" y="190" width="16" height="16" rx="3" fill="#161b22"/>
 <rect x="1876" y="190" width="16" height="16" rx="3" fill="#0e4429"/>
@@ -704,13 +705,13 @@
 <rect x="1916" y="190" width="16" height="16" rx="3" fill="#26a641"/>
 <rect x="1936" y="190" width="16" height="16" rx="3" fill="#39d353"/>
 <text x="1956" y="205" class="legend-label">More</text>
-<text x="52" y="205" class="total">💰 Total: $31,219.32 across 671 days (2025~2027)</text>
+<text x="52" y="205" class="total">💰 Total: $31,219.32 across 672 days (2025~2027)</text>
 
 <line x1="16" y1="220" x2="1976" y2="220" stroke="#30363d" stroke-width="1"/>
 <text x="16" y="238" class="stat">Daily avg: <tspan class="stat-val">$215.31</tspan></text>
 <text x="216" y="238" class="stat">Weekly avg: <tspan class="stat-val">$1,007.07</tspan></text>
 <text x="16" y="256" class="stat">Peak: <tspan class="stat-val">$5,623.88</tspan> (2026-12-25)</text>
-<text x="216" y="256" class="stat">Active: <tspan class="stat-val">145</tspan> / 671 days</text>
+<text x="216" y="256" class="stat">Active: <tspan class="stat-val">145</tspan> / 672 days</text>
 
 
 <text x="16" y="276" class="section-title">Avg by weekday</text>
