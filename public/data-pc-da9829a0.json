@@ -2836,13 +2836,13 @@
   },
   {
     "date": "2027-01-01",
-    "count": 666.04,
+    "count": 689.02,
     "level": 3,
-    "inputTokens": 18533979,
-    "outputTokens": 7128140,
-    "totalTokens": 993061900,
-    "cacheReadTokens": 934419309,
-    "cacheCreationTokens": 32980472,
+    "inputTokens": 18948059,
+    "outputTokens": 7393981,
+    "totalTokens": 1028940031,
+    "cacheReadTokens": 968335289,
+    "cacheCreationTokens": 34262702,
     "cacheHitRate": 97,
     "modelsUsed": [
       "claude-fable-5-2",
@@ -2854,23 +2854,23 @@
     "modelBreakdowns": [
       {
         "model": "claude-opus-5-6",
-        "cost": 406.3
+        "cost": 423.75
       },
       {
         "model": "claude-fable-5-2",
-        "cost": 183.45
+        "cost": 187.39
       },
       {
         "model": "gpt-6.3-astra",
-        "cost": 54.77
+        "cost": 56.07
       },
       {
         "model": "claude-sonnet-5-6",
-        "cost": 20.46
+        "cost": 20.73
       },
       {
         "model": "gpt-5.6-luna",
-        "cost": 1.07
+        "cost": 1.08
       }
     ]
   }
