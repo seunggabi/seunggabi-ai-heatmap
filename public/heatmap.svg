@@ -696,7 +696,7 @@
 <rect x="1952" y="80" width="16" height="16" rx="3" fill="#0e4429"><title>2026-12-29 (Tue)&#10;Cost: $1,254.96&#10;In: 21,338,392 / Out: 10,364,244&#10;Total: 1,542,496,113&#10;Cache hit: 93%&#10;claude-fable-5-2: $367.87&#10;claude-opus-5-6: $834.52&#10;gpt-6.3-astra: $20.02&#10;claude-sonnet-5-5: $13.03&#10;claude-sonnet-5-6: $18.60&#10;gpt-5.6-luna: $0.39&#10;claude-haiku-5-5: $0.53</title></rect>
 <rect x="1952" y="100" width="16" height="16" rx="3" fill="#0e4429"><title>2026-12-30 (Wed)&#10;Cost: $895.45&#10;In: 17,383,486 / Out: 7,630,331&#10;Total: 1,259,360,491&#10;Cache hit: 96%&#10;claude-fable-5-2: $440.04&#10;claude-opus-5-6: $421.35&#10;claude-sonnet-5-6: $28.14&#10;gpt-6.3-astra: $4.96&#10;claude-sonnet-5-5: $0.48&#10;gpt-5.6-luna: $0.07&#10;claude-haiku-5-5: $0.40</title></rect>
 <rect x="1952" y="120" width="16" height="16" rx="3" fill="#006d32"><title>2026-12-31 (Thu)&#10;Cost: $2,164.45&#10;In: 42,032,928 / Out: 22,419,621&#10;Total: 3,254,272,990&#10;Cache hit: 95%&#10;claude-opus-5-6: $1,502.86&#10;claude-fable-5-2: $517.50&#10;claude-sonnet-5-6: $132.93&#10;gpt-6.3-astra: $7.68&#10;claude-opus-5-5: $2.01&#10;claude-haiku-5-5: $1.32&#10;gpt-5.6-luna: $0.15</title></rect>
-<rect x="1952" y="140" width="16" height="16" rx="3" fill="#006d32"><title>2027-01-01 (Fri)&#10;Cost: $1,611.44&#10;In: 40,032,109 / Out: 17,485,350&#10;Total: 2,522,415,458&#10;Cache hit: 96%&#10;claude-opus-5-6: $993.00&#10;claude-fable-5-2: $446.38&#10;claude-sonnet-5-6: $102.53&#10;gpt-6.3-astra: $67.97&#10;gpt-5.6-luna: $1.19&#10;claude-haiku-5-5: $0.37</title></rect>
+<rect x="1952" y="140" width="16" height="16" rx="3" fill="#006d32"><title>2027-01-01 (Fri)&#10;Cost: $1,663.48&#10;In: 40,963,012 / Out: 18,062,541&#10;Total: 2,607,042,590&#10;Cache hit: 96%&#10;claude-opus-5-6: $1,028.93&#10;claude-fable-5-2: $458.13&#10;claude-sonnet-5-6: $104.99&#10;gpt-6.3-astra: $69.85&#10;gpt-5.6-luna: $1.21&#10;claude-haiku-5-5: $0.37</title></rect>
 <text x="1816" y="205" class="legend-label">Less</text>
 <rect x="1856" y="190" width="16" height="16" rx="3" fill="#161b22"/>
 <rect x="1876" y="190" width="16" height="16" rx="3" fill="#0e4429"/>
@@ -704,22 +704,22 @@
 <rect x="1916" y="190" width="16" height="16" rx="3" fill="#26a641"/>
 <rect x="1936" y="190" width="16" height="16" rx="3" fill="#39d353"/>
 <text x="1956" y="205" class="legend-label">More</text>
-<text x="52" y="205" class="total">💰 Total: $31,141.82 across 671 days (2025~2027)</text>
+<text x="52" y="205" class="total">💰 Total: $31,193.86 across 671 days (2025~2027)</text>
 
 <line x1="16" y1="220" x2="1976" y2="220" stroke="#30363d" stroke-width="1"/>
-<text x="16" y="238" class="stat">Daily avg: <tspan class="stat-val">$214.77</tspan></text>
-<text x="216" y="238" class="stat">Weekly avg: <tspan class="stat-val">$1,004.57</tspan></text>
+<text x="16" y="238" class="stat">Daily avg: <tspan class="stat-val">$215.13</tspan></text>
+<text x="216" y="238" class="stat">Weekly avg: <tspan class="stat-val">$1,006.25</tspan></text>
 <text x="16" y="256" class="stat">Peak: <tspan class="stat-val">$5,623.88</tspan> (2026-12-25)</text>
 <text x="216" y="256" class="stat">Active: <tspan class="stat-val">145</tspan> / 671 days</text>
 
 
 <text x="16" y="276" class="section-title">Avg by weekday</text>
-<text x="16" y="302" class="bar-label">Sun</text><rect x="52" y="292" width="570.6102380828961" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="628.6102380828961" y="303" class="bar-val">$121.99</text>
-<text x="16" y="324" class="bar-label">Mon</text><rect x="52" y="314" width="1072.8365038950506" height="14" rx="3" fill="#26a641" opacity="0.85"/><text x="1130.8365038950506" y="325" class="bar-val">$229.36</text>
-<text x="16" y="346" class="bar-label">Tue</text><rect x="52" y="336" width="790.5466989633628" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="848.5466989633628" y="347" class="bar-val">$169.01</text>
-<text x="16" y="368" class="bar-label">Wed</text><rect x="52" y="358" width="748.2264444330349" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="806.2264444330349" y="369" class="bar-val">$159.97</text>
-<text x="16" y="390" class="bar-label">Thu</text><rect x="52" y="380" width="1118.8020972594893" height="14" rx="3" fill="#26a641" opacity="0.85"/><text x="1176.8020972594893" y="391" class="bar-val">$239.19</text>
-<text x="16" y="412" class="bar-label">Fri</text><rect x="52" y="402" width="1860" height="14" rx="3" fill="#39d353" opacity="0.85"/><text x="1918" y="413" class="bar-val">$397.65</text>
-<text x="16" y="434" class="bar-label">Sat</text><rect x="52" y="424" width="690.6244526223912" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="748.6244526223912" y="435" class="bar-val">$147.65</text>
+<text x="16" y="302" class="bar-label">Sun</text><rect x="52" y="292" width="567.5156850995614" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="625.5156850995614" y="303" class="bar-val">$121.99</text>
+<text x="16" y="324" class="bar-label">Mon</text><rect x="52" y="314" width="1067.0182602285631" height="14" rx="3" fill="#26a641" opacity="0.85"/><text x="1125.0182602285631" y="325" class="bar-val">$229.36</text>
+<text x="16" y="346" class="bar-label">Tue</text><rect x="52" y="336" width="786.2593790338052" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="844.2593790338052" y="347" class="bar-val">$169.01</text>
+<text x="16" y="368" class="bar-label">Wed</text><rect x="52" y="358" width="744.1686371570747" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="802.1686371570747" y="369" class="bar-val">$159.97</text>
+<text x="16" y="390" class="bar-label">Thu</text><rect x="52" y="380" width="1112.734571413007" height="14" rx="3" fill="#26a641" opacity="0.85"/><text x="1170.734571413007" y="391" class="bar-val">$239.19</text>
+<text x="16" y="412" class="bar-label">Fri</text><rect x="52" y="402" width="1860" height="14" rx="3" fill="#39d353" opacity="0.85"/><text x="1918" y="413" class="bar-val">$399.82</text>
+<text x="16" y="434" class="bar-label">Sat</text><rect x="52" y="424" width="686.87903444096" height="14" rx="3" fill="#006d32" opacity="0.85"/><text x="744.87903444096" y="435" class="bar-val">$147.65</text>
 
 </svg>
